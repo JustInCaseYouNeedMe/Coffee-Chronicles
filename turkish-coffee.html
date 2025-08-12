@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Turkish Coffee • The Coffee Chronicles</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="branding">
+        <h1>The Coffee Chronicles</h1>
+        <p class="tagline">Buna Beti Café</p>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content-wrapper">
+      <section class="posts-section post-page" style="flex:1 1 100%; max-width: 800px;">
+        <article class="post-card full-post" style="border-left: none;">
+          <h2>Turkish Coffee</h2>
+          <p>
+            Turkish coffee, known as <em>Türk kahvesi</em>, is brewed by
+            simmering finely ground coffee in a small pot called a
+            <em>cezve</em>. The drink’s rich foam and ritual service have
+            become part of daily life and special ceremonies in Turkey.
+            Coffee entered the Ottoman Empire in the 16th century and
+            quickly became integral to its society【162778306964332†L176-L183】. There
+            are several stories about how coffee first reached Istanbul:
+            two Syrian entrepreneurs may have opened a coffeehouse there in
+            1554, or the Governor of Yemen, Özdemir Pasha, could have
+            introduced coffee to the city in 1517【162778306964332†L146-L150】. Whatever
+            the route, this centuries‑old brewing method remains largely
+            unchanged and is now recognised by UNESCO as an
+            Intangible Cultural Heritage of Humanity【162778306964332†L134-L138】.
+          </p>
+          <h3>Recipe</h3>
+          <ul>
+            <li><strong>Beans:</strong> 7 g finely ground Turkish coffee per cup</li>
+            <li><strong>Water:</strong> 70 ml cold water per cup</li>
+            <li><strong>Sugar (optional):</strong> 1–2 tsp, added at the start</li>
+            <li><strong>Equipment:</strong> cezve (ibrik), demitasse cups</li>
+          </ul>
+          <ol>
+            <li>Measure water into the cezve. Add sugar if using and stir to dissolve.</li>
+            <li>Add the finely ground coffee and stir gently to combine.</li>
+            <li>Place the cezve over low heat. As the mixture heats, a dark foam will form.</li>
+            <li>Just before it comes to a boil, remove from heat and spoon some foam into each cup.</li>
+            <li>Return the cezve to the heat and allow foam to rise again. Pour the remaining coffee slowly into the cups.</li>
+            <li>Let the grounds settle for a minute before sipping. Serve with a glass of water and Turkish delight.</li>
+          </ol>
+          <p>
+            Turkish coffee is traditionally enjoyed slowly while chatting
+            with friends. Ask Buna Beti for variations—she can suggest
+            spice additions like cardamom or guide you through modern
+            interpretations.
+          </p>
+          <h3>Footnotes</h3>
+          <ol class="footnotes">
+            <li>
+              Coffee may have been introduced to Istanbul by Syrian
+              entrepreneurs in 1554 or by Governor Özdemir Pasha in
+              1517【162778306964332†L146-L150】.
+            </li>
+            <li>
+              Coffeehouses played an important role in Ottoman society and
+              coffee culture was recognised by UNESCO as an Intangible
+              Cultural Heritage【162778306964332†L134-L138】【162778306964332†L176-L183】.
+            </li>
+          </ol>
+        </article>
+        <!-- Comments -->
+        <section class="comments">
+          <h3>Discuss</h3>
+          <div id="comment-list"></div>
+          <form id="comment-form">
+            <input
+              type="text"
+              id="comment-name"
+              placeholder="Your name"
+              required
+            />
+            <textarea
+              id="comment-text"
+              rows="3"
+              placeholder="Share your thoughts..."
+              required
+            ></textarea>
+            <button type="submit">Post Comment</button>
+          </form>
+        </section>
+      </section>
+      <aside class="chat-section" style="flex:1 1 35%; min-width:260px;">
+        <h2>Buna Beti Recipe Chat</h2>
+        <div class="chat-window" id="chat-window">
+          <!-- Chat messages will appear here -->
+        </div>
+        <form id="chat-form" class="chat-form">
+          <input
+            type="text"
+            id="chat-input"
+            class="chat-input"
+            placeholder="Ask Buna Beti..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="chat-submit">Send</button>
+        </form>
+        <p class="chat-info">
+          <small>
+            This chat uses OpenAI’s API. Enter your API key in
+            <code>script.js</code> to enable recipe generation.
+          </small>
+        </p>
+      </aside>
+    </main>
+    <footer class="site-footer">
+      <p>
+        © 2025 Buna Beti Café • The Coffee Chronicles. All rights reserved.
+      </p>
+    </footer>
+    <script src="../script.js"></script>
+    <script src="../comments.js"></script>
+  </body>
+</html>

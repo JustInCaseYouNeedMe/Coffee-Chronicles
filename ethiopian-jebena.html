@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ethiopian Jebena • The Coffee Chronicles</title>
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body>
+    <!-- Header reused from index -->
+    <header class="site-header">
+      <div class="branding">
+        <h1>The Coffee Chronicles</h1>
+        <p class="tagline">Buna Beti Café</p>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="../index.html">Home</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content-wrapper">
+      <section class="posts-section post-page" style="flex:1 1 100%; max-width: 800px;">
+        <article class="post-card full-post" style="border-left: none;">
+          <h2>Ethiopian Jebena</h2>
+          <p>
+            Ethiopian coffee culture traces back centuries. According to
+            legend, a goat herder named Kaldi discovered coffee when he
+            noticed his goats became energetic after eating cherries from a
+            particular tree【325011529110484†L169-L180】. He shared his
+            discovery with a local abbot, who brewed the cherries into a
+            beverage that helped monks stay awake during long evening
+            prayers【325011529110484†L169-L180】. Coffee culture then spread
+            east from Ethiopia.
+          </p>
+          <p>
+            A traditional Ethiopian coffee ceremony uses a clay pot called a
+            <em>jebena</em>. Green arabica beans are pan‑roasted, ground and
+            simmered over hot coals. The resulting brew is poured into
+            handleless cups from a height to create a frothy head.
+          </p>
+          <h3>Recipe</h3>
+          <ul>
+            <li><strong>Beans:</strong> 18&nbsp;g freshly roasted Ethiopian coffee</li>
+            <li><strong>Water:</strong> 270&nbsp;g filtered water</li>
+            <li><strong>Grind:</strong> medium‑coarse</li>
+            <li><strong>Equipment:</strong> clay jebena, heat source, cups</li>
+          </ul>
+          <ol>
+            <li>Heat the jebena with a small amount of water.</li>
+            <li>Add the ground coffee and pour in the rest of the water.</li>
+            <li>Place over gentle heat and allow the coffee to simmer; do not let it boil over.</li>
+            <li>When foam rises to the neck, remove from heat and let it settle, then return to heat and repeat once more.</li>
+            <li>Pour the coffee slowly from a height into small cups to aerate and create foam.</li>
+            <li>Serve with popcorn or roasted barley as is customary.</li>
+          </ol>
+          <p>
+            Feel free to ask Buna Beti for variations—she can suggest
+            adjustments for body and clarity, or guide you through a
+            different pour‑over method.
+          </p>
+          <h3>Footnotes</h3>
+          <ol class="footnotes">
+            <li>
+              Legend of Kaldi and the origin of coffee【325011529110484†L169-L180】.
+            </li>
+          </ol>
+        </article>
+        <!-- Comment section -->
+        <section class="comments">
+          <h3>Discuss</h3>
+          <div id="comment-list"></div>
+          <form id="comment-form">
+            <input
+              type="text"
+              id="comment-name"
+              placeholder="Your name"
+              required
+            />
+            <textarea
+              id="comment-text"
+              rows="3"
+              placeholder="Share your thoughts..."
+              required
+            ></textarea>
+            <button type="submit">Post Comment</button>
+          </form>
+        </section>
+      </section>
+      <!-- Optional chat panel on posts page -->
+      <aside class="chat-section" style="flex:1 1 35%; min-width:260px;">
+        <h2>Buna Beti Recipe Chat</h2>
+        <div class="chat-window" id="chat-window">
+          <!-- Chat messages will appear here -->
+        </div>
+        <form id="chat-form" class="chat-form">
+          <input
+            type="text"
+            id="chat-input"
+            class="chat-input"
+            placeholder="Ask Buna Beti..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="chat-submit">Send</button>
+        </form>
+        <p class="chat-info">
+          <small>
+            This chat uses OpenAI’s API. Enter your API key in
+            <code>script.js</code> to enable recipe generation.
+          </small>
+        </p>
+      </aside>
+    </main>
+    <footer class="site-footer">
+      <p>
+        © 2025 Buna Beti Café • The Coffee Chronicles. All rights reserved.
+      </p>
+    </footer>
+    <script src="../script.js"></script>
+    <script src="../comments.js"></script>
+  </body>
+</html>

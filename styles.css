@@ -1,0 +1,309 @@
+/*
+  Stylesheet for The Coffee Chronicles.
+
+  This file defines the visual appearance of the website, including
+  layout, colors and typography. The palette draws inspiration from
+  parchment, coffee and warm earth tones to evoke the origin story
+  of coffee while keeping the interface modern and inviting.
+*/
+
+/* Base styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Georgia", serif;
+  line-height: 1.6;
+  color: #4b371c;
+  background-color: #faf7f1;
+}
+
+a {
+  color: #6b3e2a;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  margin-top: 0;
+  color: #3a260f;
+}
+
+p {
+  margin: 0.5rem 0 1rem;
+}
+
+/* Header */
+.site-header {
+  background-image: url("images/background.png");
+  background-repeat: repeat;
+  background-size: 600px 600px;
+  padding: 2rem;
+  text-align: center;
+  color: #3a260f;
+  position: relative;
+  border-bottom: 4px solid #d4b48a;
+}
+
+.branding h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.2rem;
+}
+
+.branding .tagline {
+  font-size: 1rem;
+  letter-spacing: 1px;
+  color: #5a4226;
+}
+
+.main-nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 0;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.main-nav a {
+  font-weight: bold;
+  padding: 0.3rem 0.5rem;
+  border-radius: 4px;
+}
+
+.main-nav a.active,
+.main-nav a:hover {
+  background-color: #e9d3b6;
+}
+
+/* Main content layout */
+.content-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  gap: 1.5rem;
+}
+
+.posts-section {
+  flex: 2 1 55%;
+  min-width: 300px;
+}
+
+.posts-section h2 {
+  margin-bottom: 1rem;
+}
+
+.post-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.post-card {
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 1.2rem 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.07);
+  border-left: 6px solid #d4b48a;
+}
+
+.post-card h3 {
+  margin-top: 0;
+}
+
+.post-card p {
+  margin-bottom: 0.8rem;
+  color: #56381e;
+}
+
+.read-more {
+  font-weight: bold;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-top: 0.2rem;
+  color: #82562b;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+}
+
+/* Chat panel */
+.chat-section {
+  flex: 1 1 35%;
+  min-width: 280px;
+  background-color: #fffefc;
+  border: 1px solid #e2cfb2;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+}
+
+.chat-section h2 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+  font-size: 1.3rem;
+}
+
+.chat-window {
+  flex-grow: 1;
+  height: 350px;
+  border: 1px solid #e2cfb2;
+  padding: 0.5rem;
+  overflow-y: auto;
+  background-color: #fff;
+  border-radius: 4px;
+  margin-bottom: 0.7rem;
+}
+
+.chat-form {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.chat-input {
+  flex-grow: 1;
+  padding: 0.5rem;
+  border: 1px solid #d4b48a;
+  border-radius: 4px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.chat-input:focus {
+  border-color: #82562b;
+}
+
+.chat-submit {
+  padding: 0.5rem 0.8rem;
+  background-color: #82562b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.chat-submit:hover {
+  background-color: #6e4521;
+}
+
+.chat-info {
+  margin-top: 0.6rem;
+  color: #85714f;
+  font-size: 0.75rem;
+}
+
+/* Chat messages */
+.message {
+  margin: 0.4rem 0;
+  padding: 0.5rem 0.7rem;
+  border-radius: 8px;
+  max-width: 85%;
+  word-wrap: break-word;
+  line-height: 1.4;
+  font-size: 0.95rem;
+}
+
+.message.user {
+  background-color: #e9d3b6;
+  align-self: flex-end;
+}
+
+.message.assistant {
+  background-color: #f5ede3;
+  align-self: flex-start;
+}
+
+/* Footer */
+.site-footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #f0e8da;
+  border-top: 2px solid #d4b48a;
+  font-size: 0.9rem;
+}
+
+/* Comments section */
+.comments {
+  margin-top: 2rem;
+}
+
+.comments h3 {
+  margin-bottom: 0.8rem;
+  color: #3a260f;
+}
+
+.comment {
+  background-color: #f7efe2;
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  margin-bottom: 0.6rem;
+}
+
+.comment strong {
+  display: block;
+  margin-bottom: 0.2rem;
+  color: #6b3e2a;
+}
+
+.comments form {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.comments form input,
+.comments form textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #d4b48a;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 1rem;
+  resize: vertical;
+}
+
+.comments form button {
+  align-self: flex-start;
+  padding: 0.5rem 1rem;
+  background-color: #82562b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.comments form button:hover {
+  background-color: #6e4521;
+}
+
+/* Responsive adjustments */
+@media (max-width: 800px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+  .posts-section,
+  .chat-section {
+    flex: 1 1 100%;
+  }
+  .chat-window {
+    height: 300px;
+  }
+}

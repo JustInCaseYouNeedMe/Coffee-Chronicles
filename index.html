@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Coffee Chronicles • Buna Beti Café</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Site header with decorative background -->
+    <header class="site-header">
+      <div class="branding">
+        <h1>The Coffee Chronicles</h1>
+        <p class="tagline">Buna Beti Café</p>
+      </div>
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="content-wrapper">
+      <!-- Blog posts section -->
+      <section class="posts-section">
+        <h2>Latest Recipes</h2>
+        <div class="post-list">
+          <!-- Sample post #1 -->
+          <article class="post-card">
+            <div class="post-card-text">
+              <h3><a href="posts/ethiopian-jebena.html">Ethiopian Jebena</a></h3>
+              <p>
+                Experience a traditional Ethiopian coffee ceremony with jebena,
+                featuring aromatic arabica beans and centuries‑old ritual.
+              </p>
+              <a class="read-more" href="posts/ethiopian-jebena.html">Read More</a>
+            </div>
+          </article>
+          <!-- Sample post #2 -->
+          <article class="post-card">
+            <div class="post-card-text">
+              <h3><a href="posts/turkish-coffee.html">Turkish Coffee</a></h3>
+              <p>
+                Thick, rich and sweet—learn how to make authentic Turkish coffee
+                in a cezve with finely ground beans.
+              </p>
+              <a class="read-more" href="posts/turkish-coffee.html">Read More</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Chat panel section -->
+      <aside class="chat-section">
+        <h2>Buna Beti Recipe Chat</h2>
+        <div class="chat-window" id="chat-window">
+          <!-- Chat messages will appear here -->
+        </div>
+        <form id="chat-form" class="chat-form">
+          <input
+            type="text"
+            id="chat-input"
+            class="chat-input"
+            placeholder="Ask Buna Beti..."
+            autocomplete="off"
+            required
+          />
+          <button type="submit" class="chat-submit">Send</button>
+        </form>
+        <p class="chat-info">
+          <small>
+            This chat uses OpenAI’s API. Enter your API key in
+            <code>script.js</code> to enable recipe generation.
+          </small>
+        </p>
+      </aside>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        © 2025 Buna Beti Café • The Coffee Chronicles. All rights reserved.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
